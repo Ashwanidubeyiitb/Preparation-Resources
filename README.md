@@ -1,0 +1,3 @@
+Regarding the STFU ML book, I would strongly recommend reading the preface first. It will give you a clear idea of how to approach the book efficiently.
+Also, before starting any topic, check whether it is marked as **Core** or **Optional** for your target role. Otherwise, you may end up spending a lot of time on topics that are not very important for your interviews.
+The book is intentionally broad so that it can help students targeting different roles, but not every section is equally necessary for everyone. Focus on the high-yield topics first, revise them properly, and then move to optional sections if you have extra time.
