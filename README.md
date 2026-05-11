@@ -29,4 +29,4 @@ That spaced revision matters much more than continuously collecting new resource
 
 ## For DSA
 
-https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z this sheet is gold. Try to finish it properly and then keep revising aprroaches he used.
+https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z this sheet is gold. Try to finish it properly and then keep revising approaches he used.
