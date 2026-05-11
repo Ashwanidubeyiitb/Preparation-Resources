@@ -8,7 +8,7 @@ Focus on the high-yield topics first, revise them properly, and then move to opt
 
 ---
 
-## Interview Preparation Advice
+## Interview Preparation Advice (for puzzles and probability)
 
 If you're not specifically targeting quant roles, try to finish Brainstellar and around 50 challenging DSA/problems first. That alone is enough for many software and general analyst interviews.
 
