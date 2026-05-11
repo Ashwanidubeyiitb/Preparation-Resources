@@ -26,3 +26,7 @@ At first, the number of books and resources may feel overwhelming, but there’s
 4. Do one final revision again during the week before interviews.
 
 That spaced revision matters much more than continuously collecting new resources.
+
+## For DSA
+
+https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z this sheet is gold. Try to finish it properly and then keep revising aprroaches he used.
